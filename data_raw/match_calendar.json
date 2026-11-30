@@ -1,19 +1,19 @@
 [
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7520914",
-    "date": "ZATERDAG, 29 AUGUSTUS 2026",
-    "homeTeam": "K. SV Veurne A",
-    "homeScore": "1",
-    "awayTeam": "Club Roeselare",
-    "awayScore": "1"
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520919",
     "date": "ZATERDAG, 29 AUGUSTUS 2026",
     "homeTeam": "K. FC Heist A",
     "homeScore": "0",
     "awayTeam": "KFC Aalbeke Sport A",
     "awayScore": "0"
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7520914",
+    "date": "ZATERDAG, 29 AUGUSTUS 2026",
+    "homeTeam": "K. SV Veurne A",
+    "homeScore": "1",
+    "awayTeam": "Club Roeselare",
+    "awayScore": "1"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520916",
@@ -72,20 +72,20 @@
     "awayScore": "2"
   },
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7520923",
-    "date": "ZATERDAG, 5 SEPTEMBER 2026",
-    "homeTeam": "K. Eendr. Wervik A",
-    "homeScore": "1",
-    "awayTeam": "K. FC Varsenare A",
-    "awayScore": "2"
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520922",
     "date": "ZATERDAG, 5 SEPTEMBER 2026",
     "homeTeam": "KFC Aalbeke Sport A",
     "homeScore": "6",
     "awayTeam": "K. SK Beveren-Leie A",
     "awayScore": "4"
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7520923",
+    "date": "ZATERDAG, 5 SEPTEMBER 2026",
+    "homeTeam": "K. Eendr. Wervik A",
+    "homeScore": "1",
+    "awayTeam": "K. FC Varsenare A",
+    "awayScore": "2"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520927",
@@ -360,20 +360,20 @@
     "awayScore": "2"
   },
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7520960",
-    "date": "ZONDAG, 4 OKTOBER 2026",
-    "homeTeam": "K. FC Heist A",
-    "homeScore": "0",
-    "awayTeam": "K. Eendr. Wervik A",
-    "awayScore": "0"
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520959",
     "date": "ZONDAG, 4 OKTOBER 2026",
     "homeTeam": "K.R.C. Waregem A",
     "homeScore": "1",
     "awayTeam": "S.V. Wevelgem City A",
     "awayScore": "1"
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7520960",
+    "date": "ZONDAG, 4 OKTOBER 2026",
+    "homeTeam": "K. FC Heist A",
+    "homeScore": "0",
+    "awayTeam": "K. Eendr. Wervik A",
+    "awayScore": "0"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520961",
@@ -472,14 +472,6 @@
     "awayScore": "1"
   },
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7520975",
-    "date": "ZONDAG, 18 OKTOBER 2026",
-    "homeTeam": "K.R.C. Waregem A",
-    "homeScore": "5",
-    "awayTeam": "FC Sp. Heestert A",
-    "awayScore": "0"
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520977",
     "date": "ZONDAG, 18 OKTOBER 2026",
     "homeTeam": "K. FC Marke A",
@@ -494,6 +486,14 @@
     "homeScore": "2",
     "awayTeam": "K. Sassp. Boezinge A",
     "awayScore": "1"
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7520975",
+    "date": "ZONDAG, 18 OKTOBER 2026",
+    "homeTeam": "K.R.C. Waregem A",
+    "homeScore": "5",
+    "awayTeam": "FC Sp. Heestert A",
+    "awayScore": "0"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7520973",
@@ -808,20 +808,20 @@
     "awayScore": "0"
   },
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7521015",
-    "date": "ZONDAG, 22 NOVEMBER 2026",
-    "homeTeam": "K. SK Beveren-Leie A",
-    "homeScore": "0",
-    "awayTeam": "K. FC Marke A",
-    "awayScore": "2"
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521012",
     "date": "ZONDAG, 22 NOVEMBER 2026",
     "homeTeam": "FC Sp. Heestert A",
     "homeScore": "1",
     "awayTeam": "K. FC Varsenare A",
     "awayScore": "6"
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7521015",
+    "date": "ZONDAG, 22 NOVEMBER 2026",
+    "homeTeam": "K. SK Beveren-Leie A",
+    "homeScore": "0",
+    "awayTeam": "K. FC Marke A",
+    "awayScore": "2"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521016",
@@ -835,64 +835,72 @@
     "url": "https://www.rbfa.be/nl/wedstrijd/7521018",
     "date": "ZATERDAG, 28 NOVEMBER 2026",
     "homeTeam": "K. Eendr. Wervik A",
-    "homeScore": null,
+    "homeScore": "1",
     "awayTeam": "KFC Aalbeke Sport A",
-    "awayScore": null
+    "awayScore": "3"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521019",
     "date": "ZATERDAG, 28 NOVEMBER 2026",
     "homeTeam": "SV Ingelmunster A",
-    "homeScore": null,
+    "homeScore": "0",
     "awayTeam": "FC Sp. Heestert A",
-    "awayScore": null
+    "awayScore": "2"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521020",
     "date": "ZATERDAG, 28 NOVEMBER 2026",
     "homeTeam": "K. RC Bissegem",
-    "homeScore": null,
+    "homeScore": "9",
     "awayTeam": "K. SK Beveren-Leie A",
-    "awayScore": null
+    "awayScore": "1"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521021",
     "date": "ZATERDAG, 28 NOVEMBER 2026",
     "homeTeam": "K. FC Varsenare A",
-    "homeScore": null,
+    "homeScore": "0",
     "awayTeam": "K.R.C. Waregem A",
-    "awayScore": null
+    "awayScore": "2"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521022",
     "date": "ZONDAG, 29 NOVEMBER 2026",
     "homeTeam": "K.S.C. Wielsbeke",
-    "homeScore": null,
+    "homeScore": "5",
     "awayTeam": "S.V. Wevelgem City A",
-    "awayScore": null
+    "awayScore": "0"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521023",
     "date": "ZONDAG, 29 NOVEMBER 2026",
     "homeTeam": "K. VC Ardooie A",
-    "homeScore": null,
+    "homeScore": "1",
     "awayTeam": "K. Sassp. Boezinge A",
-    "awayScore": null
-  },
-  {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7521025",
-    "date": "ZONDAG, 29 NOVEMBER 2026",
-    "homeTeam": "K. FC Marke A",
-    "homeScore": null,
-    "awayTeam": "K. SV Veurne A",
-    "awayScore": null
+    "awayScore": "3"
   },
   {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521024",
     "date": "ZONDAG, 29 NOVEMBER 2026",
     "homeTeam": "K. FC Heist A",
-    "homeScore": null,
+    "homeScore": "1",
     "awayTeam": "Club Roeselare",
+    "awayScore": "1"
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7521025",
+    "date": "ZONDAG, 29 NOVEMBER 2026",
+    "homeTeam": "K. FC Marke A",
+    "homeScore": "3",
+    "awayTeam": "K. SV Veurne A",
+    "awayScore": "1"
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7521027",
+    "date": "ZATERDAG, 5 DECEMBER 2026",
+    "homeTeam": "KFC Aalbeke Sport A",
+    "homeScore": null,
+    "awayTeam": "K. VC Ardooie A",
     "awayScore": null
   },
   {
@@ -901,14 +909,6 @@
     "homeTeam": "K. Sassp. Boezinge A",
     "homeScore": null,
     "awayTeam": "K.S.C. Wielsbeke",
-    "awayScore": null
-  },
-  {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7521027",
-    "date": "ZATERDAG, 5 DECEMBER 2026",
-    "homeTeam": "KFC Aalbeke Sport A",
-    "homeScore": null,
-    "awayTeam": "K. VC Ardooie A",
     "awayScore": null
   },
   {
@@ -1416,19 +1416,19 @@
     "awayScore": null
   },
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7521094",
-    "date": "ZATERDAG, 27 FEBRUARI 2027",
-    "homeTeam": "K. SV Veurne A",
-    "homeScore": null,
-    "awayTeam": "KFC Aalbeke Sport A",
-    "awayScore": null
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521093",
     "date": "ZATERDAG, 27 FEBRUARI 2027",
     "homeTeam": "FC Sp. Heestert A",
     "homeScore": null,
     "awayTeam": "SV Ingelmunster A",
+    "awayScore": null
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7521094",
+    "date": "ZATERDAG, 27 FEBRUARI 2027",
+    "homeTeam": "K. SV Veurne A",
+    "homeScore": null,
+    "awayTeam": "KFC Aalbeke Sport A",
     "awayScore": null
   },
   {
@@ -1608,19 +1608,19 @@
     "awayScore": null
   },
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7521117",
-    "date": "ZATERDAG, 20 MAART 2027",
-    "homeTeam": "K. Sassp. Boezinge A",
-    "homeScore": null,
-    "awayTeam": "K. VC Ardooie A",
-    "awayScore": null
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521118",
     "date": "ZATERDAG, 20 MAART 2027",
     "homeTeam": "K. Eendr. Wervik A",
     "homeScore": null,
     "awayTeam": "FC Sp. Heestert A",
+    "awayScore": null
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7521117",
+    "date": "ZATERDAG, 20 MAART 2027",
+    "homeTeam": "K. Sassp. Boezinge A",
+    "homeScore": null,
+    "awayTeam": "K. VC Ardooie A",
     "awayScore": null
   },
   {
@@ -1664,19 +1664,19 @@
     "awayScore": null
   },
   {
-    "url": "https://www.rbfa.be/nl/wedstrijd/7521127",
-    "date": "ZATERDAG, 3 APRIL 2027",
-    "homeTeam": "K. SK Beveren-Leie A",
-    "homeScore": null,
-    "awayTeam": "K. RC Bissegem",
-    "awayScore": null
-  },
-  {
     "url": "https://www.rbfa.be/nl/wedstrijd/7521124",
     "date": "ZATERDAG, 3 APRIL 2027",
     "homeTeam": "K. SV Veurne A",
     "homeScore": null,
     "awayTeam": "K. Sassp. Boezinge A",
+    "awayScore": null
+  },
+  {
+    "url": "https://www.rbfa.be/nl/wedstrijd/7521127",
+    "date": "ZATERDAG, 3 APRIL 2027",
+    "homeTeam": "K. SK Beveren-Leie A",
+    "homeScore": null,
+    "awayTeam": "K. RC Bissegem",
     "awayScore": null
   },
   {
