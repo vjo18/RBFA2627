@@ -1,12 +1,12 @@
 {
   "seasonYear": 2026,
-  "missingBirthyears": 20,
-  "totalPlayers": 376,
+  "missingBirthyears": 22,
+  "totalPlayers": 378,
   "teams": {
     "Club Roeselare": {
-      "averageStarterAge": 29.0,
-      "averageSubstituteAge": 22.7,
-      "starterAppearances": 154,
+      "averageStarterAge": 28.9,
+      "averageSubstituteAge": 22.6,
+      "starterAppearances": 165,
       "starterAges": [
         24,
         30,
@@ -161,26 +161,37 @@
         21,
         31,
         20,
+        19,
+        29,
+        25,
+        30,
+        36,
+        28,
+        30,
+        31,
+        21,
+        31,
+        20,
         19
       ],
       "missingBirthyears": 2,
       "totalPlayers": 26,
-      "substituteAppearances": 49,
+      "substituteAppearances": 52,
       "players": [
         {
           "name": "Arne Hélin",
           "age": 30,
-          "minutes": 1068
+          "minutes": 1158
         },
         {
           "name": "Bram Helin",
           "age": 28,
-          "minutes": 1159
+          "minutes": 1249
         },
         {
           "name": "Brent Mandeville",
           "age": 20,
-          "minutes": 191
+          "minutes": 259
         },
         {
           "name": "Cedric Makekula Mitu Muendele",
@@ -195,7 +206,7 @@
         {
           "name": "Gianni Vandecasteele",
           "age": 31,
-          "minutes": 943
+          "minutes": 1011
         },
         {
           "name": "Gilles Decuyper",
@@ -205,7 +216,7 @@
         {
           "name": "Jean-Baptiste Johan Devolder",
           "age": 25,
-          "minutes": 766
+          "minutes": 856
         },
         {
           "name": "Jean-Yves Roger Devolder",
@@ -220,32 +231,32 @@
         {
           "name": "Jordin Nico Decorte",
           "age": 29,
-          "minutes": 630
+          "minutes": 720
         },
         {
           "name": "Lauden Hugelier",
           "age": 36,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Mauro Dumoulin",
           "age": 19,
-          "minutes": 329
+          "minutes": 351
         },
         {
           "name": "Michiel Verlinde",
           "age": 31,
-          "minutes": 1064
+          "minutes": 1154
         },
         {
           "name": "Mohamedamin El Issati",
           "age": 19,
-          "minutes": 569
+          "minutes": 637
         },
         {
           "name": "Remi De Vlieghe",
           "age": 20,
-          "minutes": 29
+          "minutes": 51
         },
         {
           "name": "Robbie Bolombo",
@@ -255,7 +266,7 @@
         {
           "name": "Sam Vanhuyse",
           "age": 25,
-          "minutes": 505
+          "minutes": 527
         },
         {
           "name": "Sebastiaan Maesen",
@@ -275,7 +286,7 @@
         {
           "name": "Tristan Prinsier",
           "age": 21,
-          "minutes": 351
+          "minutes": 419
         },
         {
           "name": "Vincent Provoost",
@@ -285,14 +296,14 @@
         {
           "name": "Yoran Deleu",
           "age": 30,
-          "minutes": 939
+          "minutes": 1029
         }
       ]
     },
     "FC Sp. Heestert A": {
       "averageStarterAge": 26.0,
-      "averageSubstituteAge": 23.4,
-      "starterAppearances": 153,
+      "averageSubstituteAge": 23.2,
+      "starterAppearances": 163,
       "starterAges": [
         27,
         22,
@@ -446,16 +457,26 @@
         38,
         25,
         26,
+        23,
+        27,
+        18,
+        20,
+        22,
+        32,
+        26,
+        38,
+        25,
+        31,
         23
       ],
       "missingBirthyears": 3,
       "totalPlayers": 31,
-      "substituteAppearances": 34,
+      "substituteAppearances": 37,
       "players": [
         {
           "name": "Aaron Balcaen",
           "age": 25,
-          "minutes": 1153
+          "minutes": 1243
         },
         {
           "name": "Adrien Michel Hermant",
@@ -475,7 +496,7 @@
         {
           "name": "Arthur Hugelier",
           "age": 18,
-          "minutes": 376
+          "minutes": 436
         },
         {
           "name": "Ayman Benmessaoud Ahomir",
@@ -495,7 +516,7 @@
         {
           "name": "Dylan David Bourquin",
           "age": 31,
-          "minutes": 1029
+          "minutes": 1119
         },
         {
           "name": "Emile Vandererven",
@@ -515,7 +536,7 @@
         {
           "name": "Imad Zmimer",
           "age": 26,
-          "minutes": 308
+          "minutes": 354
         },
         {
           "name": "Jeremy Brogniez",
@@ -525,7 +546,7 @@
         {
           "name": "Jeremy Guido Brogniez",
           "age": 38,
-          "minutes": 970
+          "minutes": 1036
         },
         {
           "name": "Joppe Decruy",
@@ -540,27 +561,27 @@
         {
           "name": "Lenny Rassalle",
           "age": 21,
-          "minutes": 761
+          "minutes": 805
         },
         {
           "name": "Louis Callewier",
           "age": 19,
-          "minutes": 289
+          "minutes": 313
         },
         {
           "name": "Mattice Bekaert",
           "age": 23,
-          "minutes": 1257
+          "minutes": 1347
         },
         {
           "name": "Mauro Mercher",
           "age": 22,
-          "minutes": 975
+          "minutes": 1065
         },
         {
           "name": "Nicolas Gheeraert",
           "age": 32,
-          "minutes": 712
+          "minutes": 802
         },
         {
           "name": "Niels Stael",
@@ -580,24 +601,24 @@
         {
           "name": "Tom Thieren",
           "age": 27,
-          "minutes": 900
+          "minutes": 990
         },
         {
           "name": "Yanis Khefif",
           "age": 24,
-          "minutes": 74
+          "minutes": 104
         },
         {
           "name": "Yentel Decruyenaere",
           "age": 20,
-          "minutes": 648
+          "minutes": 738
         }
       ]
     },
     "K. Eendr. Wervik A": {
-      "averageStarterAge": 24.5,
+      "averageStarterAge": 24.6,
       "averageSubstituteAge": 25.0,
-      "starterAppearances": 154,
+      "starterAppearances": 165,
       "starterAges": [
         34,
         25,
@@ -752,7 +773,18 @@
         24,
         24,
         20,
-        30
+        30,
+        34,
+        25,
+        21,
+        32,
+        22,
+        30,
+        20,
+        24,
+        24,
+        24,
+        20
       ],
       "missingBirthyears": 1,
       "totalPlayers": 23,
@@ -776,12 +808,12 @@
         {
           "name": "Bilal Al Ghami",
           "age": 20,
-          "minutes": 683
+          "minutes": 773
         },
         {
           "name": "Bilal El Houcine Belghaouar",
           "age": 30,
-          "minutes": 806
+          "minutes": 896
         },
         {
           "name": "Billal Debiche",
@@ -796,17 +828,17 @@
         {
           "name": "Dylan Olievier",
           "age": 34,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Emiel Stevens",
           "age": 20,
-          "minutes": 1193
+          "minutes": 1283
         },
         {
           "name": "Geoffrey Coppin",
           "age": 24,
-          "minutes": 1193
+          "minutes": 1283
         },
         {
           "name": "Jonathan Harrang",
@@ -821,7 +853,7 @@
         {
           "name": "Kamal Diaz Jlal",
           "age": 24,
-          "minutes": 221
+          "minutes": 311
         },
         {
           "name": "Maxim Driessens",
@@ -831,17 +863,17 @@
         {
           "name": "Neil Serbouh",
           "age": 22,
-          "minutes": 1204
+          "minutes": 1294
         },
         {
           "name": "Olivann Bossom",
           "age": 21,
-          "minutes": 1050
+          "minutes": 1140
         },
         {
           "name": "Quentin Christophe Despringre",
           "age": 24,
-          "minutes": 817
+          "minutes": 907
         },
         {
           "name": "Walid Meftah Ben Abed",
@@ -861,19 +893,19 @@
         {
           "name": "Younes Haci",
           "age": 25,
-          "minutes": 943
+          "minutes": 1024
         },
         {
           "name": "Youssef Bouyfoulkitne",
           "age": 32,
-          "minutes": 655
+          "minutes": 745
         }
       ]
     },
     "K. FC Heist A": {
-      "averageStarterAge": 25.8,
-      "averageSubstituteAge": 22.9,
-      "starterAppearances": 154,
+      "averageStarterAge": 25.7,
+      "averageSubstituteAge": 22.8,
+      "starterAppearances": 165,
       "starterAges": [
         26,
         20,
@@ -1028,16 +1060,27 @@
         32,
         20,
         25,
-        25
+        25,
+        26,
+        20,
+        29,
+        23,
+        24,
+        27,
+        20,
+        32,
+        27,
+        21,
+        27
       ],
       "missingBirthyears": 2,
       "totalPlayers": 26,
-      "substituteAppearances": 50,
+      "substituteAppearances": 53,
       "players": [
         {
           "name": "Bixenti Ducoulombier",
           "age": 23,
-          "minutes": 767
+          "minutes": 857
         },
         {
           "name": "Bram De Baets",
@@ -1047,12 +1090,12 @@
         {
           "name": "Brecht Timmerman",
           "age": 27,
-          "minutes": 611
+          "minutes": 701
         },
         {
           "name": "Bruno Delhaye",
           "age": 21,
-          "minutes": 422
+          "minutes": 442
         },
         {
           "name": "Dante Ovyn",
@@ -1062,7 +1105,7 @@
         {
           "name": "Diaz Denise Axelsson De Baets",
           "age": 20,
-          "minutes": 272
+          "minutes": 362
         },
         {
           "name": "Jan Claessens",
@@ -1072,12 +1115,12 @@
         {
           "name": "Jarne Vancompernolle",
           "age": 27,
-          "minutes": 515
+          "minutes": 588
         },
         {
           "name": "Jarno Boone",
           "age": 32,
-          "minutes": 916
+          "minutes": 1006
         },
         {
           "name": "Jasper Réginald Verhofstede",
@@ -1087,12 +1130,12 @@
         {
           "name": "Kiran De Bel",
           "age": 20,
-          "minutes": 291
+          "minutes": 361
         },
         {
           "name": "Kjell Delos",
           "age": 21,
-          "minutes": 438
+          "minutes": 469
         },
         {
           "name": "Lenny Frank Buyl",
@@ -1102,12 +1145,12 @@
         {
           "name": "Marwane El Houfi",
           "age": 21,
-          "minutes": 155
+          "minutes": 225
         },
         {
           "name": "Miguel De Block",
           "age": 26,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Pascal Ohiaeri",
@@ -1122,12 +1165,12 @@
         {
           "name": "Tenas Virgili",
           "age": 24,
-          "minutes": 376
+          "minutes": 393
         },
         {
           "name": "Thibo Gies",
           "age": 29,
-          "minutes": 1106
+          "minutes": 1196
         },
         {
           "name": "Thomas Vuyts",
@@ -1142,7 +1185,7 @@
         {
           "name": "Tibo Andries",
           "age": 27,
-          "minutes": 1049
+          "minutes": 1108
         },
         {
           "name": "Xander Timmerman",
@@ -1152,14 +1195,14 @@
         {
           "name": "Yoni Delporte",
           "age": 24,
-          "minutes": 1170
+          "minutes": 1260
         }
       ]
     },
     "K. FC Marke A": {
       "averageStarterAge": 26.9,
-      "averageSubstituteAge": 24.8,
-      "starterAppearances": 154,
+      "averageSubstituteAge": 24.7,
+      "starterAppearances": 165,
       "starterAges": [
         20,
         19,
@@ -1301,6 +1344,17 @@
         24,
         34,
         22,
+        26,
+        27,
+        21,
+        35,
+        19,
+        26,
+        27,
+        28,
+        24,
+        34,
+        33,
         26,
         27,
         21,
@@ -1318,22 +1372,22 @@
       ],
       "missingBirthyears": 1,
       "totalPlayers": 22,
-      "substituteAppearances": 45,
+      "substituteAppearances": 47,
       "players": [
         {
           "name": "Amaury Demuynck",
           "age": 21,
-          "minutes": 965
+          "minutes": 1055
         },
         {
           "name": "Anthony Degrendel",
           "age": 35,
-          "minutes": 986
+          "minutes": 1076
         },
         {
           "name": "Arne Naessens",
           "age": 26,
-          "minutes": 865
+          "minutes": 933
         },
         {
           "name": "Bastien Servaege",
@@ -1343,12 +1397,12 @@
         {
           "name": "Benjamin Bonte",
           "age": 33,
-          "minutes": 762
+          "minutes": 852
         },
         {
           "name": "Bob Desmet",
           "age": 24,
-          "minutes": 1062
+          "minutes": 1152
         },
         {
           "name": "Brecht Santy",
@@ -1363,7 +1417,7 @@
         {
           "name": "Hannes Tieberghien",
           "age": 34,
-          "minutes": 874
+          "minutes": 964
         },
         {
           "name": "Jannis Bourgeois",
@@ -1373,7 +1427,7 @@
         {
           "name": "Jarne Wullaert",
           "age": 27,
-          "minutes": 1153
+          "minutes": 1243
         },
         {
           "name": "Jasper Cafmeyer",
@@ -1383,17 +1437,17 @@
         {
           "name": "Jelle Duthoo",
           "age": 27,
-          "minutes": 1220
+          "minutes": 1310
         },
         {
           "name": "Lander Denduyver",
           "age": 27,
-          "minutes": 452
+          "minutes": 474
         },
         {
           "name": "Lucas Coornaert",
           "age": 22,
-          "minutes": 305
+          "minutes": 318
         },
         {
           "name": "Michiel Tieberghien",
@@ -1413,24 +1467,24 @@
         {
           "name": "Simon Van Lierde",
           "age": 19,
-          "minutes": 750
+          "minutes": 840
         },
         {
           "name": "Thibault Trioen",
           "age": 26,
-          "minutes": 1053
+          "minutes": 1130
         },
         {
           "name": "Thomas Menghis",
           "age": 28,
-          "minutes": 1157
+          "minutes": 1247
         }
       ]
     },
     "K. FC Varsenare A": {
       "averageStarterAge": 24.1,
       "averageSubstituteAge": 22.5,
-      "starterAppearances": 154,
+      "starterAppearances": 165,
       "starterAges": [
         23,
         25,
@@ -1585,11 +1639,22 @@
         22,
         28,
         24,
+        22,
+        23,
+        25,
+        20,
+        23,
+        34,
+        25,
+        21,
+        25,
+        28,
+        24,
         22
       ],
-      "missingBirthyears": 1,
-      "totalPlayers": 20,
-      "substituteAppearances": 45,
+      "missingBirthyears": 2,
+      "totalPlayers": 21,
+      "substituteAppearances": 46,
       "players": [
         {
           "name": "Andreas De Kerpel",
@@ -1599,17 +1664,17 @@
         {
           "name": "Bavo Butaye",
           "age": 24,
-          "minutes": 836
+          "minutes": 849
         },
         {
           "name": "Benoit Onraet",
           "age": 25,
-          "minutes": 1080
+          "minutes": 1170
         },
         {
           "name": "Brent Ooghe",
           "age": 23,
-          "minutes": 568
+          "minutes": 658
         },
         {
           "name": "Eleazar Osei-Berkoe",
@@ -1619,17 +1684,17 @@
         {
           "name": "Gaëtan Deschepper",
           "age": 28,
-          "minutes": 855
+          "minutes": 945
         },
         {
           "name": "Ilko Kesteleyn",
           "age": 24,
-          "minutes": 1064
+          "minutes": 1154
         },
         {
           "name": "Jari Van De Maele",
           "age": 25,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Joppe Tijtgat",
@@ -1649,7 +1714,7 @@
         {
           "name": "Kiron Beernaert",
           "age": 25,
-          "minutes": 609
+          "minutes": 686
         },
         {
           "name": "Martijn Ameel",
@@ -1659,17 +1724,17 @@
         {
           "name": "Matteo Compernolle",
           "age": 20,
-          "minutes": 981
+          "minutes": 1071
         },
         {
           "name": "Milan Van De Maele",
           "age": 21,
-          "minutes": 1168
+          "minutes": 1258
         },
         {
           "name": "Olivier Delcampe",
           "age": 34,
-          "minutes": 941
+          "minutes": 1031
         },
         {
           "name": "Rune Vandamme-Vinckier",
@@ -1679,19 +1744,19 @@
         {
           "name": "Sebastien Cattoor",
           "age": 23,
-          "minutes": 810
+          "minutes": 900
         },
         {
           "name": "Timon Bogaert",
           "age": 22,
-          "minutes": 1072
+          "minutes": 1159
         }
       ]
     },
     "K. RC Bissegem": {
-      "averageStarterAge": 27.0,
+      "averageStarterAge": 27.1,
       "averageSubstituteAge": 23.9,
-      "starterAppearances": 154,
+      "starterAppearances": 165,
       "starterAges": [
         27,
         29,
@@ -1846,21 +1911,32 @@
         26,
         24,
         29,
-        27
+        27,
+        27,
+        29,
+        24,
+        30,
+        30,
+        26,
+        26,
+        24,
+        29,
+        27,
+        36
       ],
       "missingBirthyears": 0,
       "totalPlayers": 26,
-      "substituteAppearances": 44,
+      "substituteAppearances": 49,
       "players": [
         {
           "name": "Andres Dewaele",
           "age": 24,
-          "minutes": 1163
+          "minutes": 1241
         },
         {
           "name": "Arne Derycke",
           "age": 30,
-          "minutes": 427
+          "minutes": 495
         },
         {
           "name": "Arnold Vandenborre",
@@ -1870,12 +1946,12 @@
         {
           "name": "August Laverge",
           "age": 22,
-          "minutes": 197
+          "minutes": 240
         },
         {
           "name": "Bruno Dhoop",
           "age": 27,
-          "minutes": 1249
+          "minutes": 1339
         },
         {
           "name": "Clément Michel Doolaeghe",
@@ -1890,7 +1966,7 @@
         {
           "name": "Emiel Martens",
           "age": 27,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Ennio Franklin Tack",
@@ -1900,17 +1976,17 @@
         {
           "name": "Ewoud Defevere",
           "age": 30,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Glenn Lapeire",
           "age": 26,
-          "minutes": 1033
+          "minutes": 1111
         },
         {
           "name": "Harm Vansteenkiste",
           "age": 24,
-          "minutes": 661
+          "minutes": 683
         },
         {
           "name": "Ismaïl El Ouassif",
@@ -1925,12 +2001,12 @@
         {
           "name": "Jenci Dejonghe",
           "age": 36,
-          "minutes": 1005
+          "minutes": 1095
         },
         {
           "name": "Lennert Lingier",
           "age": 26,
-          "minutes": 843
+          "minutes": 890
         },
         {
           "name": "Lowie Joost Laperre",
@@ -1950,22 +2026,22 @@
         {
           "name": "Noah Vanhouwaert",
           "age": 19,
-          "minutes": 319
+          "minutes": 341
         },
         {
           "name": "Orry Vancraeyveldt",
           "age": 29,
-          "minutes": 614
+          "minutes": 704
         },
         {
           "name": "Robin Douven",
           "age": 31,
-          "minutes": 294
+          "minutes": 306
         },
         {
           "name": "Rutger Sturm",
           "age": 29,
-          "minutes": 429
+          "minutes": 497
         },
         {
           "name": "Sory Kaba",
@@ -1975,19 +2051,19 @@
         {
           "name": "Yari Vercaemere",
           "age": 21,
-          "minutes": 112
+          "minutes": 124
         },
         {
           "name": "Zito Bostoen",
           "age": 24,
-          "minutes": 1260
+          "minutes": 1350
         }
       ]
     },
     "K. SK Beveren-Leie A": {
       "averageStarterAge": 24.2,
-      "averageSubstituteAge": 20.8,
-      "starterAppearances": 154,
+      "averageSubstituteAge": 20.9,
+      "starterAppearances": 165,
       "starterAges": [
         29,
         27,
@@ -2142,31 +2218,42 @@
         26,
         21,
         25,
-        24
+        24,
+        29,
+        27,
+        25,
+        24,
+        19,
+        21,
+        30,
+        18,
+        26,
+        23,
+        25
       ],
       "missingBirthyears": 2,
       "totalPlayers": 25,
-      "substituteAppearances": 43,
+      "substituteAppearances": 47,
       "players": [
         {
           "name": "Alessandro Dujardin",
           "age": 25,
-          "minutes": 1069
+          "minutes": 1159
         },
         {
           "name": "Alpha Mamoudou Sylla",
           "age": 19,
-          "minutes": 1073
+          "minutes": 1163
         },
         {
           "name": "Baptiste Vandoorne",
           "age": 18,
-          "minutes": 915
+          "minutes": 1005
         },
         {
           "name": "Benoit Degruyter",
           "age": 29,
-          "minutes": 1223
+          "minutes": 1313
         },
         {
           "name": "Bilal El Ouassif",
@@ -2176,7 +2263,7 @@
         {
           "name": "Bryan Khetta",
           "age": 26,
-          "minutes": 1035
+          "minutes": 1119
         },
         {
           "name": "Cyriel Vandenabeele",
@@ -2186,12 +2273,12 @@
         {
           "name": "Dario Wandels",
           "age": 21,
-          "minutes": 452
+          "minutes": 472
         },
         {
           "name": "Dmitry Konstantinovich Kryzhanovskiy",
           "age": 21,
-          "minutes": 815
+          "minutes": 885
         },
         {
           "name": "Emiel Vervaecke",
@@ -2201,7 +2288,7 @@
         {
           "name": "Gianni Sobrie",
           "age": 24,
-          "minutes": 990
+          "minutes": 1080
         },
         {
           "name": "Gilles De Greve",
@@ -2211,7 +2298,7 @@
         {
           "name": "Ilyas Akhandaf",
           "age": 19,
-          "minutes": 200
+          "minutes": 206
         },
         {
           "name": "Jari Longueville",
@@ -2236,39 +2323,39 @@
         {
           "name": "Maarten Vanlerberghe",
           "age": 25,
-          "minutes": 592
+          "minutes": 682
         },
         {
           "name": "Mathis De Vreeze",
           "age": 23,
-          "minutes": 520
+          "minutes": 610
         },
         {
           "name": "Rimas Vande Vyver",
           "age": 21,
-          "minutes": 328
+          "minutes": 338
         },
         {
           "name": "Safouane Rahhab",
           "age": 26,
-          "minutes": 982
+          "minutes": 1002
         },
         {
           "name": "Vincenzo Dujardin",
           "age": 27,
-          "minutes": 400
+          "minutes": 480
         },
         {
           "name": "Yani Desmet",
           "age": 30,
-          "minutes": 1170
+          "minutes": 1240
         }
       ]
     },
     "K. SV Veurne A": {
       "averageStarterAge": 27.6,
-      "averageSubstituteAge": 25.0,
-      "starterAppearances": 154,
+      "averageSubstituteAge": 24.9,
+      "starterAppearances": 165,
       "starterAges": [
         21,
         39,
@@ -2423,16 +2510,27 @@
         36,
         20,
         30,
-        28
+        28,
+        21,
+        39,
+        24,
+        21,
+        31,
+        22,
+        24,
+        29,
+        23,
+        36,
+        30
       ],
       "missingBirthyears": 0,
       "totalPlayers": 19,
-      "substituteAppearances": 38,
+      "substituteAppearances": 40,
       "players": [
         {
           "name": "Anouk Vanysacker",
           "age": 30,
-          "minutes": 1215
+          "minutes": 1305
         },
         {
           "name": "Axel Leeman",
@@ -2442,7 +2540,7 @@
         {
           "name": "Bart Winnock",
           "age": 36,
-          "minutes": 1249
+          "minutes": 1339
         },
         {
           "name": "Cis Goesaert",
@@ -2452,17 +2550,17 @@
         {
           "name": "Dante Blanckaert",
           "age": 29,
-          "minutes": 1240
+          "minutes": 1330
         },
         {
           "name": "Dayne Clarebout",
           "age": 22,
-          "minutes": 1129
+          "minutes": 1219
         },
         {
           "name": "Gianni Jooris",
           "age": 21,
-          "minutes": 1203
+          "minutes": 1293
         },
         {
           "name": "Gilles Van Holm",
@@ -2472,7 +2570,7 @@
         {
           "name": "Jessy Blanckaert",
           "age": 28,
-          "minutes": 273
+          "minutes": 294
         },
         {
           "name": "Joppe Rathé",
@@ -2482,12 +2580,12 @@
         {
           "name": "Jordy Bardyn",
           "age": 31,
-          "minutes": 644
+          "minutes": 713
         },
         {
           "name": "Kasper De Keyrel",
           "age": 20,
-          "minutes": 1143
+          "minutes": 1179
         },
         {
           "name": "Kevin Chateau",
@@ -2497,17 +2595,17 @@
         {
           "name": "Luca Baekelandt",
           "age": 24,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Pieter Dedrie",
           "age": 39,
-          "minutes": 1024
+          "minutes": 1114
         },
         {
           "name": "Stan Vanmassenhove",
           "age": 23,
-          "minutes": 270
+          "minutes": 324
         },
         {
           "name": "Thijs Hatse",
@@ -2517,19 +2615,19 @@
         {
           "name": "Wietse Deprez",
           "age": 24,
-          "minutes": 714
+          "minutes": 804
         },
         {
           "name": "Wout Vandendriessche",
           "age": 21,
-          "minutes": 1260
+          "minutes": 1350
         }
       ]
     },
     "K. Sassp. Boezinge A": {
-      "averageStarterAge": 25.6,
-      "averageSubstituteAge": 23.1,
-      "starterAppearances": 154,
+      "averageStarterAge": 25.7,
+      "averageSubstituteAge": 23.0,
+      "starterAppearances": 164,
       "starterAges": [
         37,
         19,
@@ -2684,21 +2782,31 @@
         28,
         29,
         19,
-        27
+        27,
+        37,
+        21,
+        26,
+        26,
+        28,
+        23,
+        23,
+        28,
+        29,
+        19
       ],
-      "missingBirthyears": 0,
-      "totalPlayers": 23,
-      "substituteAppearances": 46,
+      "missingBirthyears": 1,
+      "totalPlayers": 24,
+      "substituteAppearances": 50,
       "players": [
         {
           "name": "Auguste Vandevoorde",
           "age": 19,
-          "minutes": 55
+          "minutes": 60
         },
         {
           "name": "Colin Sohier",
           "age": 21,
-          "minutes": 866
+          "minutes": 956
         },
         {
           "name": "Fabian Rassalle",
@@ -2708,12 +2816,12 @@
         {
           "name": "Ibe Duflou",
           "age": 26,
-          "minutes": 612
+          "minutes": 686
         },
         {
           "name": "Ilyas Lakfif",
           "age": 21,
-          "minutes": 614
+          "minutes": 650
         },
         {
           "name": "Jarne Jodts",
@@ -2723,17 +2831,17 @@
         {
           "name": "Joenes Kasmi",
           "age": 23,
-          "minutes": 730
+          "minutes": 815
         },
         {
           "name": "Justin Vanbrabandt",
           "age": 37,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Lennart Sampers",
           "age": 28,
-          "minutes": 971
+          "minutes": 1061
         },
         {
           "name": "Lilian Bochet",
@@ -2753,7 +2861,7 @@
         {
           "name": "Maxime Vanackere",
           "age": 19,
-          "minutes": 1197
+          "minutes": 1287
         },
         {
           "name": "Milan Cneudt",
@@ -2763,7 +2871,7 @@
         {
           "name": "Mouhamed Sarr",
           "age": 26,
-          "minutes": 651
+          "minutes": 741
         },
         {
           "name": "Owen Casier",
@@ -2773,17 +2881,17 @@
         {
           "name": "Remko Vandamme",
           "age": 24,
-          "minutes": 164
+          "minutes": 169
         },
         {
           "name": "Robbe Dumont",
           "age": 20,
-          "minutes": 470
+          "minutes": 486
         },
         {
           "name": "Robbe Vandergunst",
           "age": 23,
-          "minutes": 913
+          "minutes": 1003
         },
         {
           "name": "Sam Lemahieu",
@@ -2798,19 +2906,19 @@
         {
           "name": "Valentin Mahieu",
           "age": 29,
-          "minutes": 1249
+          "minutes": 1339
         },
         {
           "name": "Ward Maerten",
           "age": 28,
-          "minutes": 672
+          "minutes": 721
         }
       ]
     },
     "K. VC Ardooie A": {
       "averageStarterAge": 25.5,
       "averageSubstituteAge": 25.6,
-      "starterAppearances": 154,
+      "starterAppearances": 165,
       "starterAges": [
         29,
         21,
@@ -2965,41 +3073,52 @@
         23,
         23,
         33,
+        21,
+        29,
+        33,
+        25,
+        25,
+        34,
+        23,
+        18,
+        23,
+        32,
+        21,
         21
       ],
       "missingBirthyears": 0,
       "totalPlayers": 21,
-      "substituteAppearances": 56,
+      "substituteAppearances": 59,
       "players": [
         {
           "name": "Achiel Denijs",
           "age": 23,
-          "minutes": 419
+          "minutes": 424
         },
         {
           "name": "Achille Callens",
           "age": 24,
-          "minutes": 916
+          "minutes": 937
         },
         {
           "name": "Aiden Lenihan",
           "age": 23,
-          "minutes": 477
+          "minutes": 558
         },
         {
           "name": "Brent Callewaert",
           "age": 29,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Brian Depondt",
           "age": 33,
-          "minutes": 309
+          "minutes": 399
         },
         {
           "name": "Edouard Holvoet",
           "age": 26,
-          "minutes": 881
+          "minutes": 890
         },
         {
           "name": "Gianluca Cardoen",
@@ -3009,7 +3128,7 @@
         {
           "name": "Giovanni Franco Simoês",
           "age": 34,
-          "minutes": 386
+          "minutes": 476
         },
         {
           "name": "Glenn Maddens",
@@ -3019,12 +3138,12 @@
         {
           "name": "Gregory Hermans",
           "age": 32,
-          "minutes": 434
+          "minutes": 519
         },
         {
           "name": "Guillaume Tournicourt",
           "age": 21,
-          "minutes": 1051
+          "minutes": 1141
         },
         {
           "name": "Jaron Strobbe",
@@ -3034,7 +3153,7 @@
         {
           "name": "Joran Lievrouw",
           "age": 18,
-          "minutes": 1027
+          "minutes": 1096
         },
         {
           "name": "Jordi Loncke",
@@ -3044,22 +3163,22 @@
         {
           "name": "Lennert Van De Putte",
           "age": 23,
-          "minutes": 1225
+          "minutes": 1315
         },
         {
           "name": "Matisse Maelfait",
           "age": 25,
-          "minutes": 957
+          "minutes": 1047
         },
         {
           "name": "Maxim Ver Eecke",
           "age": 25,
-          "minutes": 1182
+          "minutes": 1272
         },
         {
           "name": "Milan Rudy Deprest",
           "age": 21,
-          "minutes": 883
+          "minutes": 973
         },
         {
           "name": "Noah Dumortier",
@@ -3080,8 +3199,8 @@
     },
     "K.R.C. Waregem A": {
       "averageStarterAge": 28.8,
-      "averageSubstituteAge": 22.6,
-      "starterAppearances": 154,
+      "averageSubstituteAge": 22.7,
+      "starterAppearances": 165,
       "starterAges": [
         35,
         30,
@@ -3236,26 +3355,37 @@
         23,
         26,
         25,
+        25,
+        35,
+        30,
+        30,
+        20,
+        37,
+        27,
+        29,
+        26,
+        25,
+        22,
         25
       ],
       "missingBirthyears": 2,
       "totalPlayers": 21,
-      "substituteAppearances": 51,
+      "substituteAppearances": 54,
       "players": [
         {
           "name": "Arnaut Devenyns",
           "age": 25,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Denzel Van Fleteren",
           "age": 37,
-          "minutes": 1170
+          "minutes": 1210
         },
         {
           "name": "Emiel Delmulle",
           "age": 24,
-          "minutes": 444
+          "minutes": 451
         },
         {
           "name": "Frito Naeyaert",
@@ -3265,7 +3395,7 @@
         {
           "name": "Jarne Vanderpoorten",
           "age": 27,
-          "minutes": 1248
+          "minutes": 1338
         },
         {
           "name": "Jörg Roger Dutoit",
@@ -3275,7 +3405,7 @@
         {
           "name": "Kengi Callens",
           "age": 23,
-          "minutes": 493
+          "minutes": 543
         },
         {
           "name": "Kyran Vantieghem",
@@ -3285,32 +3415,32 @@
         {
           "name": "Leko Albert Verbauwhede",
           "age": 20,
-          "minutes": 249
+          "minutes": 311
         },
         {
           "name": "Mathis Lievens",
           "age": 22,
-          "minutes": 581
+          "minutes": 664
         },
         {
           "name": "Matteo Dujardin",
           "age": 25,
-          "minutes": 818
+          "minutes": 901
         },
         {
           "name": "Robbe Debue",
           "age": 22,
-          "minutes": 669
+          "minutes": 697
         },
         {
           "name": "Robbe Driessens",
           "age": 30,
-          "minutes": 1189
+          "minutes": 1279
         },
         {
           "name": "Siebe Depraetere",
           "age": 30,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Siebe Derycke",
@@ -3320,12 +3450,12 @@
         {
           "name": "Simon Vandenabeele",
           "age": 29,
-          "minutes": 977
+          "minutes": 1067
         },
         {
           "name": "Soren Dutoit",
           "age": 35,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Thibeau Waeye",
@@ -3335,14 +3465,14 @@
         {
           "name": "Tjardo Vanderghinste",
           "age": 26,
-          "minutes": 1050
+          "minutes": 1140
         }
       ]
     },
     "K.S.C. Wielsbeke": {
       "averageStarterAge": 25.6,
-      "averageSubstituteAge": 25.6,
-      "starterAppearances": 154,
+      "averageSubstituteAge": 25.7,
+      "starterAppearances": 165,
       "starterAges": [
         26,
         22,
@@ -3487,6 +3617,17 @@
         27,
         24,
         21,
+        26,
+        29,
+        23,
+        22,
+        30,
+        31,
+        19,
+        22,
+        27,
+        24,
+        24,
         26,
         29,
         23,
@@ -3501,12 +3642,12 @@
       ],
       "missingBirthyears": 2,
       "totalPlayers": 22,
-      "substituteAppearances": 48,
+      "substituteAppearances": 50,
       "players": [
         {
           "name": "Alessio Van Den Broucke",
           "age": 24,
-          "minutes": 736
+          "minutes": 826
         },
         {
           "name": "Arne Beeuwsaert",
@@ -3516,17 +3657,17 @@
         {
           "name": "Berre De Smet",
           "age": 24,
-          "minutes": 1062
+          "minutes": 1152
         },
         {
           "name": "Charles Noppe",
           "age": 27,
-          "minutes": 1134
+          "minutes": 1224
         },
         {
           "name": "Dries Wysselinck",
           "age": 29,
-          "minutes": 1063
+          "minutes": 1153
         },
         {
           "name": "Emiel Pannecoucke",
@@ -3536,17 +3677,17 @@
         {
           "name": "Gilles Van Maeldergem",
           "age": 22,
-          "minutes": 349
+          "minutes": 439
         },
         {
           "name": "Ian Maes",
           "age": 21,
-          "minutes": 1092
+          "minutes": 1113
         },
         {
           "name": "Jonathan Verstraete",
           "age": 31,
-          "minutes": 1252
+          "minutes": 1342
         },
         {
           "name": "Kassmi Mohamed Ali",
@@ -3556,7 +3697,7 @@
         {
           "name": "Kenneth Deryckere",
           "age": 23,
-          "minutes": 874
+          "minutes": 964
         },
         {
           "name": "Lars De Meester",
@@ -3571,17 +3712,17 @@
         {
           "name": "Loris D'Haene",
           "age": 19,
-          "minutes": 902
+          "minutes": 992
         },
         {
           "name": "Matisse De Groote",
           "age": 26,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Rune Jacques Vandenborre",
           "age": 22,
-          "minutes": 752
+          "minutes": 834
         },
         {
           "name": "Senne Van Thuyne",
@@ -3591,12 +3732,12 @@
         {
           "name": "Seppe Jeroen Lecour",
           "age": 30,
-          "minutes": 1200
+          "minutes": 1269
         },
         {
           "name": "Thomas Coopman",
           "age": 33,
-          "minutes": 520
+          "minutes": 528
         },
         {
           "name": "Vic Callens",
@@ -3606,9 +3747,9 @@
       ]
     },
     "KFC Aalbeke Sport A": {
-      "averageStarterAge": 29.1,
-      "averageSubstituteAge": 24.0,
-      "starterAppearances": 152,
+      "averageStarterAge": 29.0,
+      "averageSubstituteAge": 24.2,
+      "starterAppearances": 163,
       "starterAges": [
         29,
         23,
@@ -3761,11 +3902,22 @@
         31,
         37,
         20,
+        35,
+        23,
+        23,
+        22,
+        36,
+        29,
+        20,
+        31,
+        37,
+        32,
+        20,
         35
       ],
       "missingBirthyears": 4,
       "totalPlayers": 27,
-      "substituteAppearances": 51,
+      "substituteAppearances": 55,
       "players": [
         {
           "name": "Amine Ahdach",
@@ -3775,62 +3927,62 @@
         {
           "name": "Bjarne Vanderstraeten",
           "age": 29,
-          "minutes": 1261
+          "minutes": 1351
         },
         {
           "name": "Charles-Victor Otté",
           "age": 22,
-          "minutes": 1088
+          "minutes": 1178
         },
         {
           "name": "Corentin Fabrice Cottenceau",
           "age": 32,
-          "minutes": 339
+          "minutes": 412
         },
         {
           "name": "Idriss Jacob",
           "age": 20,
-          "minutes": 272
+          "minutes": 334
         },
         {
           "name": "Jan De Winter",
           "age": 35,
-          "minutes": 831
+          "minutes": 921
         },
         {
           "name": "Jasper Vanneste",
           "age": 23,
-          "minutes": 233
+          "minutes": 250
         },
         {
           "name": "Jeroen Vlieghe",
           "age": 31,
-          "minutes": 532
+          "minutes": 622
         },
         {
           "name": "Kevin Gallo",
           "age": 36,
-          "minutes": 807
+          "minutes": 897
         },
         {
           "name": "Klaas Lievrouw",
           "age": 29,
-          "minutes": 592
+          "minutes": 620
         },
         {
           "name": "Lander Wyseur",
           "age": 23,
-          "minutes": 913
+          "minutes": 1003
         },
         {
           "name": "Lenny Buyssens",
           "age": 20,
-          "minutes": 2
+          "minutes": 7
         },
         {
           "name": "Marvin Pierre Turcan",
           "age": 36,
-          "minutes": 1173
+          "minutes": 1201
         },
         {
           "name": "Michael François Slowik",
@@ -3845,7 +3997,7 @@
         {
           "name": "Pieter De Winter",
           "age": 37,
-          "minutes": 1227
+          "minutes": 1289
         },
         {
           "name": "Sabri Bensalem",
@@ -3865,7 +4017,7 @@
         {
           "name": "Thibaut Millecamps",
           "age": 20,
-          "minutes": 778
+          "minutes": 863
         },
         {
           "name": "Thijs Debuyck",
@@ -3880,14 +4032,14 @@
         {
           "name": "Xandro Cagliostro",
           "age": 23,
-          "minutes": 540
+          "minutes": 630
         }
       ]
     },
     "S.V. Wevelgem City A": {
       "averageStarterAge": 28.0,
-      "averageSubstituteAge": 23.2,
-      "starterAppearances": 154,
+      "averageSubstituteAge": 23.3,
+      "starterAppearances": 165,
       "starterAges": [
         33,
         31,
@@ -4042,11 +4194,22 @@
         24,
         27,
         27,
-        23
+        23,
+        33,
+        31,
+        27,
+        36,
+        26,
+        22,
+        27,
+        27,
+        30,
+        23,
+        21
       ],
       "missingBirthyears": 0,
       "totalPlayers": 22,
-      "substituteAppearances": 49,
+      "substituteAppearances": 53,
       "players": [
         {
           "name": "Anton Masselis",
@@ -4076,27 +4239,27 @@
         {
           "name": "Gauthier Van De Geuchte",
           "age": 31,
-          "minutes": 1033
+          "minutes": 1123
         },
         {
           "name": "Gilles Bouckaert",
           "age": 27,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Gilles Hamers",
           "age": 27,
-          "minutes": 825
+          "minutes": 915
         },
         {
           "name": "Jasper Noël Beyens",
           "age": 36,
-          "minutes": 1225
+          "minutes": 1315
         },
         {
           "name": "Jens Couckuyt",
           "age": 20,
-          "minutes": 13
+          "minutes": 47
         },
         {
           "name": "Jordy Beirlaen",
@@ -4106,52 +4269,52 @@
         {
           "name": "Jorgen Rogiers",
           "age": 33,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Marc Couckuyt",
           "age": 22,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Maxime Cottignie",
           "age": 27,
-          "minutes": 1048
+          "minutes": 1138
         },
         {
           "name": "Mehdi Oumedjeber",
           "age": 30,
-          "minutes": 1039
+          "minutes": 1095
         },
         {
           "name": "Raf Vanhuylebrouck",
           "age": 23,
-          "minutes": 627
+          "minutes": 695
         },
         {
           "name": "Robbe Dekiere",
           "age": 32,
-          "minutes": 562
+          "minutes": 568
         },
         {
           "name": "Said Hafidh Khatib",
           "age": 21,
-          "minutes": 462
+          "minutes": 546
         },
         {
           "name": "Thibau Laevens",
           "age": 26,
-          "minutes": 1070
+          "minutes": 1154
         },
         {
           "name": "Tibo Margo",
           "age": 24,
-          "minutes": 568
+          "minutes": 590
         },
         {
           "name": "Victor Cuvelier",
           "age": 23,
-          "minutes": 644
+          "minutes": 650
         },
         {
           "name": "Xander Vandenbroucke",
@@ -4163,7 +4326,7 @@
     "SV Ingelmunster A": {
       "averageStarterAge": 24.3,
       "averageSubstituteAge": 24.3,
-      "starterAppearances": 154,
+      "starterAppearances": 165,
       "starterAges": [
         27,
         21,
@@ -4318,11 +4481,22 @@
         30,
         22,
         23,
+        29,
+        27,
+        23,
+        24,
+        23,
+        23,
+        19,
+        30,
+        22,
+        23,
+        21,
         29
       ],
       "missingBirthyears": 0,
       "totalPlayers": 22,
-      "substituteAppearances": 37,
+      "substituteAppearances": 40,
       "players": [
         {
           "name": "Adam Khalil El-Sayed",
@@ -4332,17 +4506,17 @@
         {
           "name": "Alexandre Vandemaele",
           "age": 20,
-          "minutes": 966
+          "minutes": 995
         },
         {
           "name": "Andres Baert",
           "age": 21,
-          "minutes": 702
+          "minutes": 792
         },
         {
           "name": "Andres Verschelde",
           "age": 29,
-          "minutes": 644
+          "minutes": 734
         },
         {
           "name": "Christ Bruno Mbiakob",
@@ -4357,22 +4531,22 @@
         {
           "name": "Gust Collette",
           "age": 24,
-          "minutes": 11
+          "minutes": 40
         },
         {
           "name": "Henry Van Parys",
           "age": 24,
-          "minutes": 1156
+          "minutes": 1217
         },
         {
           "name": "Jean-Louis Vyaene",
           "age": 23,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Jorrit Vanden Berghe",
           "age": 23,
-          "minutes": 698
+          "minutes": 788
         },
         {
           "name": "Lowie Van Renterghem",
@@ -4387,7 +4561,7 @@
         {
           "name": "Matthias Ghyselinck",
           "age": 27,
-          "minutes": 1260
+          "minutes": 1350
         },
         {
           "name": "Michiel Hanssens",
@@ -4397,7 +4571,7 @@
         {
           "name": "Remco Kentie",
           "age": 23,
-          "minutes": 1121
+          "minutes": 1211
         },
         {
           "name": "Rune Van Damme",
@@ -4407,12 +4581,12 @@
         {
           "name": "Simon Vanmarcke",
           "age": 31,
-          "minutes": 727
+          "minutes": 766
         },
         {
           "name": "Thiemen Vandeginste",
           "age": 19,
-          "minutes": 523
+          "minutes": 574
         },
         {
           "name": "Tibo Vandendriessche",
@@ -4422,17 +4596,17 @@
         {
           "name": "Vedran Verheule",
           "age": 22,
-          "minutes": 898
+          "minutes": 988
         },
         {
           "name": "Xander Vankeirsbilck",
           "age": 23,
-          "minutes": 967
+          "minutes": 1057
         },
         {
           "name": "Yoric Volckaert",
           "age": 30,
-          "minutes": 1145
+          "minutes": 1206
         }
       ]
     }
